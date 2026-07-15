@@ -1,0 +1,36 @@
+/* Saytning umumiy strukturasi */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Sahifalar yuklanganda animatsiya effekti */
+.hero-section {
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+}
+
+.main-img {
+    transition: transform 0.3s ease;
+}
+.main-img:hover {
+    transform: scale(1.05);
+}
+
+/* Kartochkalar uchun hover effektlari */
+.text-card, .project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.text-card:hover, .project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Navigatsiya havolalari faolligi */
+.navbar-nav .nav-link.active {
+    color: #198754 !important;
+    border-bottom: 2px solid #198754;
+}
